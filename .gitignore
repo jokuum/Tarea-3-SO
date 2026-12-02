@@ -1,0 +1,5 @@
+# Compilados y objetos
+build/
+simulador
+*.o
+*.out
