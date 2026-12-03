@@ -80,7 +80,7 @@ make clean   # Elimina archivos objeto y binarios generados
 
 ## Video de demostracion
 
-Enlace: _(agregar link de Drive o YouTube)_
+Enlace: https://youtu.be/MlCk6Jx-1TY
 
 ## Estructura del proyecto
 
